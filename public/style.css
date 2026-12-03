@@ -180,11 +180,7 @@ p {
     }
 }
 
-.card {
-    display: flex;
-    flex-direction: row;
-    /* other properties... */
-}
+
 
 @media screen and (max-width: 750px) {
     .card {
@@ -194,21 +190,6 @@ p {
     }
 }
 
-.bar {
-    background: var(--dark-primary);
-    color: white;
-    width: 60px;
-    min-width: 60px;
-    border-radius: 20px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-}
-
-.bar .title {
-    transform: rotate(-90deg);
-    /* more styles... */
-}
 
 
 @media screen and (max-width: 750px) {
